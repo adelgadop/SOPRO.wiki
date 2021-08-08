@@ -4,7 +4,15 @@ UTM: 518619.00 m E, 4426302.00 m N, zone 29 S (north hemisphere)
 lat:  39.986684°
 lon:  -8.781918°
 
+Porto:
+> lat:  41.218163°, lon:  -8.567008°
+
+A3:
+> lat:  38.743236°, lon:  -9.172996°
+
 # WPS (namelist.wps)
+
+
 ```
 &share
  wrf_core = 'ARW',
