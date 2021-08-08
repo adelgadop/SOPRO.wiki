@@ -57,7 +57,7 @@ lon:  -8.781918°
  io_form_metgrid = 2,
 /
 ```
-
+To see the area modeling domain, write `ncl util/plotgrids_new.ncl`
 
 
 
