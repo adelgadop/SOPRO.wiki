@@ -2,4 +2,61 @@
 UTM: 518619.00 m E, 4426302.00 m N, zone 29 S (north hemisphere)
 
 lat:  39.986684°
-lon:  -8.781918° 
+lon:  -8.781918°
+
+# WPS (namelist.wps)
+&share
+ wrf_core = 'ARW',
+ max_dom = 2,
+ start_date = '2017-09-00_00:00:00','2017-09-00_00:00:00',
+ end_date   = '2017-10-01_00:00:00','2017-10-01_00:00:00',
+ interval_seconds = 21600
+ io_form_geogrid = 2,
+/
+
+&geogrid
+ parent_id         =   1,   1,
+ parent_grid_ratio =   1,   3,
+ i_parent_start    =   1,  31,
+ j_parent_start    =   1,  17,
+ e_we              =  74, 112,
+ e_sn              =  61,  97,
+!
+ !!!!!!!!!!!!!!!!!!!!!!!!!!!! IMPORTANT NOTE !!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ ! The default datasets used to produce the MAXSNOALB and ALBEDO12M
+ ! fields have changed in WPS v4.0. These fields are now interpolated
+ ! from MODIS-based datasets.
+ !
+ ! To match the output given by the default namelist.wps in WPS v3.9.1,
+ ! the following setting for geog_data_res may be used:
+ !
+ ! geog_data_res = 'maxsnowalb_ncep+albedo_ncep+default', 'maxsnowalb_ncep+albedo_ncep+default',
+ !
+ !!!!!!!!!!!!!!!!!!!!!!!!!!!! IMPORTANT NOTE !!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+ geog_data_res = '30s', '30s',
+ dx = 9000,
+ dy = 9000,
+ map_proj = 'lambert',
+ ref_lat   =  39.99,
+ ref_lon   = -8.78,
+ truelat1  =  30.0,
+ truelat2  =  60.0,
+ stand_lon = -98.0,
+ geog_data_path = '/scr2/alejandro/WRF/DATA/GEOG/'
+/
+
+&ungrib
+ out_format = 'WPS',
+ prefix = 'FILE',
+/
+
+&metgrid
+ fg_name = 'FILE'
+ io_form_metgrid = 2,
+/
+
+
+
+
+
