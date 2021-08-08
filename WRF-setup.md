@@ -69,7 +69,7 @@ A3:
 * Link inside WPS directory `ln -sf ../../DATA/LBC/NCEP_GDAS/gdas1.fnl0p25.201709* .`
 * Ungrib the Global files downloaded from the `ds083.03`:
   * `./links_grib.csh gdas1.fnl*`
-  * ./ungrib.exe
+  * `./ungrib.exe`
 
 
 
