@@ -65,7 +65,12 @@ A3:
  io_form_metgrid = 2,
 /
 ```
-To see the area modeling domain, write `ncl util/plotgrids_new.ncl`
+* To see the area modeling domain, write `ncl util/plotgrids_new.ncl`.
+* Link inside WPS directory `ln -sf ../../DATA/LBC/NCEP_GDAS/gdas1.fnl0p25.201709* .`
+* Ungrib the Global files downloaded from the `ds083.03`:
+  * `./links_grib.csh gdas1.fnl*`
+
+
 
 
 
