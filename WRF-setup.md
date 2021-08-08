@@ -24,12 +24,12 @@ A3:
 /
 
 &geogrid
- parent_id         =   1,   1,
- parent_grid_ratio =   1,   3,
- i_parent_start    =   1,  31,
- j_parent_start    =   1,  17,
- e_we              =  74, 112,
- e_sn              =  61,  97,
+ parent_id         =   1,   1,  1,         ! two diferent modeling domain areas
+ parent_grid_ratio =   1,   5,  5,         ! 3 km of spatial resolution
+ i_parent_start    =   1,  22, 20,
+ j_parent_start    =   1,  46, 25,
+ e_we              =  50,  51, 51,
+ e_sn              =  80,  51, 51,
 !
  !!!!!!!!!!!!!!!!!!!!!!!!!!!! IMPORTANT NOTE !!!!!!!!!!!!!!!!!!!!!!!!!!!!
  ! The default datasets used to produce the MAXSNOALB and ALBEDO12M
@@ -43,15 +43,15 @@ A3:
  !
  !!!!!!!!!!!!!!!!!!!!!!!!!!!! IMPORTANT NOTE !!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
- geog_data_res = '30s', '30s',
- dx = 9000,
- dy = 9000,
+ geog_data_res = 'maxsnowalb_ncep+albedo_ncep+default', 'maxsnowalb_ncep+albedo_ncep+default',
+ dx = 15000,
+ dy = 15000,
  map_proj = 'lambert',
  ref_lat   =  39.99,
  ref_lon   = -8.78,
- truelat1  =  30.0,
- truelat2  =  60.0,
- stand_lon = -98.0,
+ truelat1  =  45.0,
+ truelat2  =  30.0,
+ stand_lon = -8.78,
  geog_data_path = '/scr2/alejandro/WRF/DATA/GEOG/'
 /
 
