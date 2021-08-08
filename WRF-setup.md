@@ -5,6 +5,7 @@ lat:  39.986684°
 lon:  -8.781918°
 
 # WPS (namelist.wps)
+```
 &share
  wrf_core = 'ARW',
  max_dom = 2,
@@ -55,7 +56,7 @@ lon:  -8.781918°
  fg_name = 'FILE'
  io_form_metgrid = 2,
 /
-
+```
 
 
 
