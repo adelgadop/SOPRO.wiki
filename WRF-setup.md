@@ -76,7 +76,7 @@ In the directory WRF, write:
 * `ln -sf ../WPS/met_em.* .`
 * Edit dates in namelist.input
 * run `real.exe`.
-* run `mpirun -np 16 -machinefile host_jano ./wrf.exe &`
+* Before to run, verify if somebody is using the noh1, write in the terminal `ssh noh1` then `top`. If nobody is using, so we can run the WRF with the following code: `mpirun -np 16 -machinefile host_jano ./wrf.exe &`
 
 
 
