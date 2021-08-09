@@ -76,6 +76,7 @@ In the directory WRF, write:
 * `ln -sf ../WPS/met_em.* .`
 * Edit dates in namelist.input
 * run `real.exe`.
+* run `mpirun -np 16 -machinefile host_jano ./wrf.exe &`
 
 
 
