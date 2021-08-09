@@ -70,8 +70,12 @@ A3:
 * Ungrib the Global files downloaded from the `ds083.03`:
   * `./links_grib.csh gdas1.fnl*`
   * `./ungrib.exe`
-* Run `metgrid.exe`. This program will horizontally interpolate the WRF Intermediate format (FILE: 2012-09-06_00) data into the grid define in the experiment design. We will see files named as `met_em.d01.<date>.nc`, `met_em.d02.<date>.nc`, `met_em.d03.<date>.nc`. 
+* Run `metgrid.exe`. This program will horizontally interpolate the WRF Intermediate format (FILE: 2012-09-06_00) data into the grid define in the experiment design. We will see files named as `met_em.d01.<date>.nc`, `met_em.d02.<date>.nc`, `met_em.d03.<date>.nc`.
 
+In the directory WRF, write:
+* `ln -sf ../WPS/met_em.* .`
+* Edit dates in namelist.input
+* run `real.exe`.
 
 
 
