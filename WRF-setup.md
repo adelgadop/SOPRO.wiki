@@ -16,9 +16,9 @@ A3:
 ```
 &share
  wrf_core = 'ARW',
- max_dom = 2,
- start_date = '2017-09-01_00:00:00','2017-09-01_00:00:00',
- end_date   = '2017-10-01_00:00:00','2017-10-01_00:00:00',
+ max_dom = 3,
+ start_date = '2017-09-01_00:00:00','2017-09-01_00:00:00', '2017-09-01_00:00:00',
+ end_date   = '2017-10-01_00:00:00','2017-10-01_00:00:00', '2017-10-01_00:00:00',
  interval_seconds = 21600
  io_form_geogrid = 2,
 /
@@ -70,6 +70,7 @@ A3:
 * Ungrib the Global files downloaded from the `ds083.03`:
   * `./links_grib.csh gdas1.fnl*`
   * `./ungrib.exe`
+* Run `metgrid.exe`. This program will horizontally interpolate the WRF Intermediate format (FILE: 2012-09-06_00) data into the grid define in the experiment design. We will see files named as `met_em.d01.<date>.nc`, `met_em.d02.<date>.nc`, `met_em.d03.<date>.nc`. 
 
 
 
