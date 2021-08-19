@@ -76,7 +76,7 @@ In the directory WRF, write:
 * `ln -sf ../WPS/met_em.* .`
 * Edit dates in namelist.input
 
-namelist.input
+# WRF (namelist.input)
 ```
  &time_control
  run_days                            = 0,
