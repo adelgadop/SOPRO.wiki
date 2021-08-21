@@ -73,10 +73,12 @@ A3:
 * Run `metgrid.exe`. This program will horizontally interpolate the WRF Intermediate format (FILE: 2012-09-06_00) data into the grid define in the experiment design. We will see files named as `met_em.d01.<date>.nc`, `met_em.d02.<date>.nc`, `met_em.d03.<date>.nc`.
 
 In the directory WRF, write:
-* `ln -sf ../WPS/met_em.* .`
+* `ln -sf ../des_files/met_em.d0* .`
 * Edit dates in namelist.input
 
 # WRF (namelist.input)
+The first run
+
 ```
  &time_control
  run_days                            = 0,
@@ -84,19 +86,20 @@ In the directory WRF, write:
  run_minutes                         = 0,
  run_seconds                         = 0,
  start_year                          = 2017, 2017, 2017,
- start_month                         = 09,   09,   09,
- start_day                           = 01,   01,   01,
+ start_month                         = 08,   08,   08,
+ start_day                           = 30,   30,   30,
  start_hour                          = 00,   00,   00,
  end_year                            = 2017, 2017, 2017,
  end_month                           = 09,   09,   09,
- end_day                             = 08,   08,   08,
+ end_day                             = 06,   06,   06,
  end_hour                            = 00,   00,   00,
  interval_seconds                    = 21600
  input_from_file                     = .true.,.true.,.true.,
  history_interval                    = 60,  60,   60,
- frames_per_outfile                  = 1000, 1000, 1000,
+ frames_per_outfile                  = 24, 24, 24,
+ history_outname                     = "/scr2/alejandro/WRF/sopro/wrfout_met/wrfout_d<domain>_<date>"
  restart                             = .false.,
- restart_interval                    = 7200,
+ restart_interval                    = 8640,
  io_form_history                     = 2
  io_form_restart                     = 2
  io_form_input                       = 2
