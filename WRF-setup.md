@@ -1,8 +1,13 @@
 # Coordinates of the center of the modeling domain area
 UTM: 518619.00 m E, 4426302.00 m N, zone 29 S (north hemisphere)
 
+3 domain (3 km)
 lat:  39.986684°
 lon:  -8.781918°
+
+4 domain (1 km)
+lat:  39.539105
+lon:  -8.021961
 
 Porto:
 > lat:  41.218163°, lon:  -8.567008°
