@@ -1,15 +1,15 @@
 # Coordinates of the center of the modeling domain area
-UTM: 518619.00 m E, 4426302.00 m N, zone 29 S (north hemisphere)
-
-4 domain (1 km)
-lat:  39.99
-lon:  -8.78
+Two modeling domain projects for Porto and Lisbon. Each project has the follow features:
 
 Porto:
 > lat:  41.218163°, lon:  -8.567008°
+d01: 9 km
+d02: 3 km  
 
-A3:
+A3 (Lisbon):
 > lat:  38.743236°, lon:  -9.172996°
+d01: 9 km
+d02: 3 km  
 
 # WPS (namelist.wps)
 
