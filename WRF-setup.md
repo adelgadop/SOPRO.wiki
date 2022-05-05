@@ -96,7 +96,6 @@ The `namelist.wps` for Lisboa is:
 /
 ```
 * To see the area modeling domain, write `ncl util/plotgrids_new.ncl`.
-* Link inside WPS directory `ln -sf $LBC/NCEP_GDAS/sep/gdas1.fnl0p25* .`
 * Ungrib the Global files downloaded from the `ds083.03`:
   * `./link_grib.csh $LBC/NCEP_GDAS/sep/gdas1*`
   * `./ungrib.exe`
