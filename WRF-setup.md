@@ -98,7 +98,7 @@ The `namelist.wps` for Lisboa is:
 * To see the area modeling domain, write `ncl util/plotgrids_new.ncl`.
 * Link inside WPS directory `ln -sf $LBC/NCEP_GDAS/sep/gdas1.fnl0p25* .`
 * Ungrib the Global files downloaded from the `ds083.03`:
-  * `./links_grib.csh gdas1.fnl*`
+  * `./link_grib.csh $LBC/NCEP_GDAS/sep/gdas1*`
   * `./ungrib.exe`
 * Run `metgrid.exe`. This program will horizontally interpolate the WRF Intermediate format (FILE: 2012-09-06_00) data into the grid define in the experiment design. We will see files named as `met_em.d01.<date>.nc`, `met_em.d02.<date>.nc`, `met_em.d03.<date>.nc`.
 
