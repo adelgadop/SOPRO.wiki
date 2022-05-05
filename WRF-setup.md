@@ -12,12 +12,12 @@ d01: 9 km
 d02: 3 km  
 
 # WPS (namelist.wps)
-
+The `namelist.wps` for Porto is:
 
 ```
 &share
  wrf_core = 'ARW',
- max_dom = 4,
+ max_dom = 2,
  start_date = '2017-08-30_00:00:00', '2017-08-30_00:00:00', '2017-08-30_00:00:00', '2017-08-30_00:00:00',
  end_date   = '2017-09-10_00:00:00', '2017-09-10_00:00:00', '2017-09-10_00:00:00', '2017-09-10_00:00:00',
  interval_seconds = 21600
@@ -25,18 +25,60 @@ d02: 3 km
 /
 
 &geogrid
- parent_id         =   1,   1,   2,   2,
- parent_grid_ratio =   1,   5,   5,   5,
- i_parent_start    =   1,  30,  70,  60,
- j_parent_start    =   1,  45, 135,  70,
- e_we              =  90, 151, 151, 151,
- e_sn              = 135, 226, 151, 151,
- geog_data_res     = '10m', '5m', '30s', '30s',
- dx = 25000,
- dy = 25000,
+ parent_id         =     0,     1,     1,     2,
+ parent_grid_ratio =     1,     3,     5,     5,
+ i_parent_start    =     1,    23,    52,    60,
+ j_parent_start    =     1,    20,    60,    70,
+ e_we              =    70,    79,   151,   151,
+ e_sn              =    70,    79,   151,   151,
+ geog_data_res     = '30s', '30s', '30s', '30s',
+ dx = 9000,
+ dy = 9000,
  map_proj = 'lambert',
- ref_lat   =  39.99,
- ref_lon   =  -8.78,
+ ref_lat   =  41.22,    ! Porto
+ ref_lon   =  -8.57,    ! Porto
+ truelat1  =  39.99,
+ truelat2  =  39.99,
+ stand_lon =  -8.78,
+ geog_data_path = '/scr2/alejandro/WRF/DATA/GEOG/'
+/
+
+&ungrib
+ out_format = 'WPS',
+ prefix = 'FILE',
+/
+
+&metgrid
+ fg_name = 'FILE'
+ io_form_metgrid = 2,
+/
+```
+
+The `namelist.wps` for Lisboa is:
+
+```
+&share
+ wrf_core = 'ARW',
+ max_dom = 2,
+ start_date = '2017-08-30_00:00:00', '2017-08-30_00:00:00', '2017-08-30_00:00:00', '2017-08-30_00:00:00',
+ end_date   = '2017-09-10_00:00:00', '2017-09-10_00:00:00', '2017-09-10_00:00:00', '2017-09-10_00:00:00',
+ interval_seconds = 21600
+ io_form_geogrid = 2,
+/
+
+&geogrid
+ parent_id         =     0,     1,     1,     2,
+ parent_grid_ratio =     1,     3,     5,     5,
+ i_parent_start    =     1,    26,    52,    60,
+ j_parent_start    =     1,    23,    60,    70,
+ e_we              =    70,    79,   151,   151,
+ e_sn              =    70,    79,   151,   151,
+ geog_data_res     = '30s', '30s', '30s', '30s',
+ dx = 9000,
+ dy = 9000,
+ map_proj = 'lambert',
+ ref_lat   =  38.74,
+ ref_lon   =  -9.17,
  truelat1  =  39.99,
  truelat2  =  39.99,
  stand_lon =  -8.78,
@@ -64,7 +106,7 @@ In the directory WRF, write:
 * `ln -sf ../des_files/met_em.d0* .`
 * Edit dates in namelist.input
 
-# WRF (namelist.input)
+# WRF (namelist.input) Porto
 The first run
 
 ```
