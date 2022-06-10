@@ -126,7 +126,7 @@ Create the `anthro_emis.inp` file. The content shown below corresponds to Lisboa
 
 ```
 &CONTROL
- wrf_dir= '/scr2/alejandro/WRF/sopro/lisboa/WRF'
+ wrf_dir= '/scr2/alejandro/WRF/sopro/lisboa/WRF-4.2.1/test/em_real'
  anthro_dir = '/scr2/alejandro/WRF/DATA/util/EDGAR-HTAP/MOZCART'
  domains    = 2
  src_file_prefix = 'EDGAR_HTAP_emi_'
