@@ -184,7 +184,7 @@ Create the `anthro_emis.inp` file. The content shown below corresponds to Lisboa
  data_yrs_offset   = +7
 ```
 
-Thereafter, run `anthro_emis < mozcart.inp`. These will create `wrfchemi_<time>_<domain>` (e.g., `wrfchemi_00z_d01`) files.
+Thereafter, run `anthro_emis < anthro_emis.inp`. These will create `wrfchemi_<time>_<domain>` (e.g., `wrfchemi_00z_d01`) files.
 
 Go to `$WRF/DATA/util/wes_coldens` directory and run `wesely < wesely.inp` and `exo_coldens < exo_coldens.inp` changing previously the path. The `wesely.inp` file only has three lines:
 
