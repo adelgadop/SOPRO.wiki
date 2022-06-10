@@ -122,7 +122,7 @@ Change the `namelist.input` in the WRF directory, and run `./real.exe`.
 cd /scr2/alejandro/WRF/DATA/util/ANTHRO/src
 ```
 
-Create the `mozcart.inp` file. The content shown below corresponds to Lisboa:
+Create the `anthro_emis.inp` file. The content shown below corresponds to Lisboa:
 
 ```
 &CONTROL
