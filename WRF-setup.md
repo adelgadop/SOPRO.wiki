@@ -1,3 +1,12 @@
+# Summary run
+1. WPS
+2. ./real in WRF
+2. MEGAN
+3. ANTHRO
+4. ./real in WRF
+5. MOZBC using CAM-Chem as chemical initial and boundary conditions for wrfbdy_d01, wrfinput_d01, wrfinput_d02
+6. ./wrf.exe
+
 # Coordinates of the center of the modeling domain area
 Two modeling domain projects for Porto and Lisbon. Each project has the follow features:
 
