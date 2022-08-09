@@ -3,6 +3,7 @@
 2. ./real in WRF
 2. MEGAN
 3. ANTHRO
+3. FINN
 4. ./real in WRF
 5. MOZBC using CAM-Chem as chemical initial and boundary conditions for wrfbdy_d01, wrfinput_d01, wrfinput_d02
 6. ./wrf.exe
