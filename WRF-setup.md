@@ -5,7 +5,7 @@
 3. ANTHRO
 3. FINN
 4. ./real in WRF
-5. MOZBC using CAM-Chem as chemical initial and boundary conditions for wrfbdy_d01, wrfinput_d01, wrfinput_d02
+5. MOZBC using CAM-Chem as chemical initial and boundary conditions for wrfbdy_d01, wrfinput_d01, wrfinput_d02. It is necessary to link "met_em" files before to run MOZBC.
 6. ./wrf.exe
 
 # Coordinates of the center of the modeling domain area
