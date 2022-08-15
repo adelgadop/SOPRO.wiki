@@ -1,7 +1,7 @@
 1. Download CAM-Chem data from https://www.acom.ucar.edu/cam-chem/cam-chem.shtml
 2. Download MOZBC program from https://www.acom.ucar.edu/wrf-chem/download.shtml
 3. Install MOZBC in the Linux server. Consider suggestions to avoid [errors with netCDF when compiling WRF-Chem tools](https://randroll.wordpress.com/2022/03/03/errors-with-netcdf-when-compiling-wrf-chem-tools-mozbc-anthro_emiss-and-bio_emiss/)
-4. Create `mozcart_camchem.inp` to map species' emission from CAM-Chem:
+4. Create `mozcart_camchem.inp` (credits: thank you, Noelia) to map species' emission from CAM-Chem:
 
 ```fortran
 &control
